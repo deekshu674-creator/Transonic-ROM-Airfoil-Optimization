@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version."
+title: "Transonic-ROM-Airfoil-Optimization: Nonlinear Murman-Cole TSP PDE, Shifted-POD, QDEIM Hyper-Reduction, and TRPOD Airfoil Shape Optimization"
+type: software
+authors:
+  - family-names: "Deekshit"
+    given-names: "M Sai"
+    email: "deekshu674@gmail.com"
+    affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
+    orcid: "https://orcid.org/0009-0009-6354-6872"
+repository-code: "https://github.com/m-sai-deekshit/Transonic-ROM-Airfoil-Optimization"
+url: "https://github.com/m-sai-deekshit/Transonic-ROM-Airfoil-Optimization"
+abstract: >-
+  An open-source computational aerodynamics framework solving the conservative
+  2D Murman-Cole nonlinear Transonic Small-Perturbation (TSP) PDE with exact
+  sparse Newton-Raphson convergence, paired with cell-volume W-weighted POD,
+  shock-registered Shifted-POD (sPOD), Galerkin/LSPG/QDEIM intrusive manifold
+  hyper-reduction, and adaptive Trust-Region POD (TRPOD) Hicks-Henne wave-drag
+  optimization for transonic airfoils.
+keywords:
+  - "transonic aerodynamics"
+  - "reduced-order modeling"
+  - "shifted POD"
+  - "QDEIM"
+  - "trust-region POD"
+  - "aerodynamic shape optimization"
+  - "Murman-Cole TSP"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
+preferred-citation:
+  type: software
+  authors:
+    - family-names: "Deekshit"
+      given-names: "M Sai"
+      email: "deekshu674@gmail.com"
+      affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
+      orcid: "https://orcid.org/0009-0009-6354-6872"
+  title: "Transonic-ROM-Airfoil-Optimization: Nonlinear Murman-Cole TSP PDE, Shifted-POD, QDEIM Hyper-Reduction, and TRPOD Airfoil Shape Optimization"
+  version: "1.0.0"
+  year: 2026
+  url: "https://github.com/m-sai-deekshit/Transonic-ROM-Airfoil-Optimization"
+  license: MIT
