@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transonic-rom"
+version = "1.0.0"
+description = "Conservative Murman-Cole Transonic Small-Perturbation solver, Cell-Weighted POD, Shock-Aligned Shifted-POD (sPOD), QDEIM-LSPG Hyper-Reduction, and Trust-Region POD (TRPOD) Aerodynamic Shape Optimization."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "M Sai Deekshit", email = "deekshu674@gmail.com"}
+]
+keywords = [
+    "transonic-aerodynamics",
+    "reduced-order-modeling",
+    "proper-orthogonal-decomposition",
+    "shifted-pod",
+    "qdeim",
+    "lspg",
+    "murman-cole",
+    "airfoil-optimization",
+    "trust-region"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "ruff>=0.4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/m-sai-deekshit/Transonic-ROM-Airfoil-Optimization"
+Repository = "https://github.com/m-sai-deekshit/Transonic-ROM-Airfoil-Optimization"
+Issues = "https://github.com/m-sai-deekshit/Transonic-ROM-Airfoil-Optimization/issues"
+
+[project.scripts]
+transonic-rom = "transonic_rom.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
