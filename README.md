@@ -33,7 +33,7 @@ flowchart LR
 ## Installation & Quick Start
 
 ```bash
-git clone https://github.com/m-sai-deekshit/Transonic-ROM-Airfoil-Optimization.git
+git clone https://github.com/deekshu674-creator/Transonic-ROM-Airfoil-Optimization.git
 cd Transonic-ROM-Airfoil-Optimization
 pip install -e ".[dev]"
 
@@ -80,7 +80,7 @@ Generated directly by `transonic-rom --output-dir results` ($N_{\text{DOF}} = 4{
 If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version.
 
 - **APA Citation:**  
-  Deekshit, M. S. (2026). *Transonic-ROM-Airfoil-Optimization: Nonlinear Murman-Cole TSP PDE, Shifted-POD, QDEIM Hyper-Reduction, and TRPOD Airfoil Shape Optimization* (Version 1.0.0) [Computer software]. GitHub. https://github.com/m-sai-deekshit/Transonic-ROM-Airfoil-Optimization (ORCID: https://orcid.org/0009-0009-6354-6872)
+  Deekshit, M. S. (2026). *Transonic-ROM-Airfoil-Optimization: Nonlinear Murman-Cole TSP PDE, Shifted-POD, QDEIM Hyper-Reduction, and TRPOD Airfoil Shape Optimization* (Version 1.0.0) [Computer software]. GitHub. https://github.com/deekshu674-creator/Transonic-ROM-Airfoil-Optimization (ORCID: https://orcid.org/0009-0009-6354-6872)
 
 - **BibTeX:**
 ```bibtex
@@ -89,7 +89,7 @@ If you use this software in academic research, engineering analysis, publication
   title   = {{Transonic-ROM-Airfoil-Optimization}: Nonlinear {Murman--Cole} {TSP} {PDE}, Shifted-{POD}, {QDEIM} Hyper-Reduction, and {TRPOD} Airfoil Shape Optimization},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/m-sai-deekshit/Transonic-ROM-Airfoil-Optimization},
+  url     = {https://github.com/deekshu674-creator/Transonic-ROM-Airfoil-Optimization},
   orcid   = {https://orcid.org/0009-0009-6354-6872},
   license = {MIT}
 }
