@@ -1,6 +1,6 @@
 """Transonic-ROM-Airfoil-Optimization: Nonlinear TSP PDE, sPOD, QDEIM & TRPOD Optimization."""
 
-from .grid import DEFAULT_GRID, GAMMA_GAS, HH_PEAKS, TSPGrid, airfoil_geometry, build_stretched_grid
+from .grid import DEFAULT_GRID, HH_PEAKS, TSPGrid, airfoil_geometry, build_stretched_grid
 from .hyper_reduction import (
     build_collateral_qdeim_from_pod,
     build_qdeim_sensors,
@@ -10,7 +10,7 @@ from .hyper_reduction import (
 from .pod import WeightedPODModel, build_weighted_pod, fit_weighted_pod_model
 from .shifted_pod import ShiftedPODSurrogate, fit_shifted_pod_surrogate, unwarp_ref_to_chord, warp_chord_to_ref
 from .trpod_optimizer import penalized_wave_drag_objective, run_trpod_optimization
-from .tsp_solver import make_tsp_residual, postprocess_state, retrim_alpha, solve_fom
+from .tsp_solver import GAMMA_GAS, make_tsp_residual, postprocess_state, retrim_alpha, solve_fom
 
 __version__ = "1.0.0"
 __author__ = "M Sai Deekshit"
