@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--6354--6872-A6CE39.svg)](https://orcid.org/0009-0009-6354-6872)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25559792.svg)](https://doi.org/10.5281/zenodo.25559792)
 
 A modular computational aerodynamics and reduced-order modeling (ROM) suite for shock-bearing transonic flow past NACA 0012-class airfoils. Solves the conservative nonlinear Transonic Small-Perturbation (TSP) PDE with sparse CSC Newton–Raphson convergence ($N_{\text{DOF}} = 4{,}005$), compares cell-volume $W$-weighted POD against shock-registered Shifted-POD, implements Galerkin/LSPG/QDEIM intrusive manifold hyper-reduction, and provides an adaptive Trust-Region POD (`TRPOD`) Hicks–Henne wave-drag optimizer.
 
