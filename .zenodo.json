@@ -1,9 +1,9 @@
 {
   "title": "Transonic-ROM-Airfoil-Optimization: Nonlinear Murman-Cole TSP PDE, Shifted-POD, QDEIM Hyper-Reduction, and TRPOD Airfoil Shape Optimization",
   "upload_type": "software",
-  "version": "1.0.0",
-  "publication_date": "2026-12-14",
-  "license": "MIT",
+  "version": "1.0.1",
+  "publication_date": "2026-12-23",
+  "license": "mit",
   "description": "Python computational aerodynamics suite featuring a sparse-Newton conservative Murman-Cole nonlinear TSP PDE solver, weighted POD, shock-registered Shifted-POD (sPOD), pivoted-QR QDEIM hyper-reduced LSPG ROM, and adaptive Trust-Region POD (TRPOD) Hicks-Henne wave-drag optimization.",
   "creators": [
     {
